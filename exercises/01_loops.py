@@ -6,7 +6,7 @@ TODO:
 4. Print the multiplication table of 5
 
 """
-for i in range(1, 10)
+for i in range(1, 10):
     print(i)
 
 num =1
@@ -22,3 +22,15 @@ while num <=100:
     sum += num
     num += 1
 print(sum)
+
+#print multiplication table of 5
+num =5
+i =1
+while i <=5:
+    if num % i == 0:
+        print( " " , num)
+        print(i, num/i)
+        i+=1
+
+
+

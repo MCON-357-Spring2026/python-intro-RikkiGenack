@@ -10,3 +10,21 @@ Demonstrate tuple immutability
 Create a tuple named 'immutable_tuple' with three integer values.
 Attempt to change the first element of the tuple to a different value and handle the exception that arises
 """
+
+friends = ("Shira", "Esti")
+friend1 , friend2 =friends
+
+coordinates= ("latitude", "longitude", "altitude")
+lat, lon, alt = coordinates
+
+difTypes = (3, "strings", 7.9)
+
+person_info= ("Emily", 18, 5.7)
+name, age, height = person_info
+
+immutable_tuple = (10, 4, 3)
+try:
+    immutable_tuple[0] = 0
+except TypeError as e:
+    print(f"Error: {e}")
+

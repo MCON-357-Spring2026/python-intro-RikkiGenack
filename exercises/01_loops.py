@@ -6,3 +6,19 @@ TODO:
 4. Print the multiplication table of 5
 
 """
+for i in range(1, 10)
+    print(i)
+
+num =1
+while num <=20:
+    if num % 2 == 0:
+        print("Even number: ", num)
+    num += 1
+
+
+num =1
+sum = 0
+while num <=100:
+    sum += num
+    num += 1
+print(sum)
